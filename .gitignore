@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Docker
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea
+
+# Build outputs
+dist
+build
+.next
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+*.db
